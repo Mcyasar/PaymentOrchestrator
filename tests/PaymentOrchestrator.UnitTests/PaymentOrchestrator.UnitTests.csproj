@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\PaymentOrchestrator.Domain\PaymentOrchestrator.Domain.csproj" />
+    <ProjectReference Include="..\..\src\PaymentOrchestrator.Features\PaymentOrchestrator.Features.csproj" />
   </ItemGroup>
 
 </Project>
