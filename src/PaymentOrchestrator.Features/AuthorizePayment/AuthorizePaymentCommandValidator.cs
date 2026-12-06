@@ -6,6 +6,10 @@ public class AuthorizePaymentCommandValidator : AbstractValidator<AuthorizePayme
 {
     public AuthorizePaymentCommandValidator()
     {
-        // Signature stub - validation rules implemented during Green Phase
+        RuleFor(x => x.Amount).GreaterThan(0);
+        RuleFor(x => x.Currency).NotEmpty();
+        RuleFor(x => x.CustomerId).NotEmpty();
+        RuleFor(x => x.PaymentMethodToken).NotEmpty();
     }
 }
+
